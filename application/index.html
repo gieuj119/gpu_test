@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>GPU Stress Test - Balanced</title>
+  <style>
+    * { margin:0; padding:0; }
+    body { background:#000; overflow:hidden; touch-action:none; }
+    canvas { display:block; }
+    #info {
+      position: fixed; top: 10px; left: 10px; color: #0f8;
+      font: bold 14px monospace; z-index: 100; pointer-events: none;
+      text-shadow: 0 0 4px #000;
+    }
+    #tip {
+      position: fixed; bottom: 15px; left: 0; right: 0; text-align: center;
+      color: #8f8; font: 15px sans-serif;
+    }
+  </style>
+</head>
+<body>
+<div id="info">Particles: <span id="count">0</span> | FPS: <span id="fps">0</span></div>
+<div id="tip">Touch to add 500K particles (Max 3.5M)</div>
+<canvas id="canvas"></canvas>
+<script type="module" src="main.js"></script>
+</body>
+</html>
